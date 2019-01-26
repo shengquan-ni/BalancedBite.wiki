@@ -12,4 +12,6 @@ This page provides the steps for developers to run BalancedBite applications:
 10. Click `Ctrl-M` on your emulator and go to `Dev Settings`. In there, navigate to `Debug server host & port for device`. In there, change the setting to use `[your IPv4 address]:[9988]`, which changes the default port to 9988. The detail of this fix is in https://stackoverflow.com/questions/41315475/react-native-error-packager-cant-listen-on-port-8081/41913126
 11. Open another terminal and navigate to `BalancedBite/BalancedBite`, which is the root folder for our react-native project. 
 12. Run `npm install` first to install all required packages
-13. Execute `npm run android-start` to start the development process
+13. Execute `npm run android-build` to bundle the project into `android/app/src/main/assets/index.android.bundle` file.
+14. Execute `npm run android-start` to start the development process
+15. Assuming you have executed step 14, when a code is changed, just go on to the emulator and click `RR` and the new changes will be load.
